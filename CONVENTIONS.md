@@ -19,7 +19,7 @@ This file is yours to change, apart from the Project facts block below, which Mo
 | CI | GitHub Actions |
 | PSGallery | Promote to Stable publishes the stable release to PSGallery, when the repository is public |
 | Releases | Build and Release releases only from `main`, and stops on any other branch. A dry run works from any branch |
-| Workflows | Pester, lint and Build and Release, with `ProjectRules`, `PSGalleryRelease` |
+| Workflows | Pester, lint and Build and Release, with `ProjectRules`, `PSGalleryRelease`, `ReleaseHandover` |
 | Project Rules | `ArrayAddition`, `CrossPlatform`, `HelpExamples`, `NestedFunctions`, `SecretsScan` |
 | Built by CI with | ModuleForge `[1.6.0-prev004, 2.0.0)`, prereleases included, from `BuildDependencies.psd1` |
 

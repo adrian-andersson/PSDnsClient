@@ -1,8 +1,8 @@
 <Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04">
   <Obj RefId="0">
     <TN RefId="0">
-      <T>System.Management.Automation.PSCustomObject</T>
-      <T>System.Object</T>
+      <T>Deserialized.System.Management.Automation.PSCustomObject</T>
+      <T>Deserialized.System.Object</T>
     </TN>
     <MS>
       <S N="moduleName">PsDnsClient</S>
@@ -10,9 +10,9 @@
       <Version N="minimumPsVersion">7.2</Version>
       <Obj N="moduleAuthors" RefId="1">
         <TN RefId="1">
-          <T>System.String[]</T>
-          <T>System.Array</T>
-          <T>System.Object</T>
+          <T>Deserialized.System.String[]</T>
+          <T>Deserialized.System.Array</T>
+          <T>Deserialized.System.Object</T>
         </TN>
         <LST>
           <S>adrian-andersson</S>
@@ -38,6 +38,17 @@
       <Nil N="ExternalModuleDependencies" />
       <S N="DefaultCommandPrefix"></S>
       <Nil N="PrivateData" />
+      <B N="publishStableToPSGallery">true</B>
+      <Obj N="limitReleasesToBranches" RefId="3">
+        <TN RefId="2">
+          <T>System.String[]</T>
+          <T>System.Array</T>
+          <T>System.Object</T>
+        </TN>
+        <LST>
+          <S>main</S>
+        </LST>
+      </Obj>
     </MS>
   </Obj>
 </Objs>
